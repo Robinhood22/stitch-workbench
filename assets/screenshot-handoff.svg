@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="60" x2="1210" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FCFF"/>
+      <stop offset="1" stop-color="#E8F0FF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="120" y1="110" x2="1160" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1D3557"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="36" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1160" height="600" rx="30" fill="url(#panel)"/>
+  <text x="112" y="136" fill="#CFE0FF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">IMPLEMENTATION HANDOFF</text>
+  <text x="112" y="208" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">Preserve the winning system,</text>
+  <text x="112" y="258" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">not just the surface styling.</text>
+  <text x="112" y="314" fill="#C9D9F6" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="24">Carry proof, hierarchy, state rigor, and trust rules into code.</text>
+
+  <rect x="112" y="376" width="324" height="198" rx="24" fill="#F8FBFF"/>
+  <text x="140" y="420" fill="#1D3557" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Preservation contract</text>
+  <text x="140" y="460" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Non-negotiables</text>
+  <text x="140" y="490" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Allowed adaptations</text>
+  <text x="140" y="520" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Flexible zones</text>
+  <text x="140" y="550" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Forbidden regressions</text>
+
+  <rect x="478" y="376" width="324" height="198" rx="24" fill="#F8FBFF"/>
+  <text x="506" y="420" fill="#1D3557" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">System invariants</text>
+  <text x="506" y="460" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Hierarchy model</text>
+  <text x="506" y="490" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">CTA priority</text>
+  <text x="506" y="520" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Proof object</text>
+  <text x="506" y="550" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">State behavior</text>
+
+  <rect x="844" y="376" width="324" height="198" rx="24" fill="#F8FBFF"/>
+  <text x="872" y="420" fill="#1D3557" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Review before ship</text>
+  <text x="872" y="460" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Same-breakpoint comparison</text>
+  <text x="872" y="490" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Screen-class calibration</text>
+  <text x="872" y="520" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Trust and decision safety</text>
+  <text x="872" y="550" fill="#415A77" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">No generic fallback UI</text>
+
+  <rect x="876" y="126" width="240" height="96" rx="24" fill="#FFFFFF" fill-opacity="0.12" stroke="#8DB4FF" stroke-opacity="0.5"/>
+  <text x="908" y="168" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Top-rated design initiator</text>
+  <text x="908" y="200" fill="#D8E6FF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="15">Direction -> system -> code -> QA</text>
+</svg>

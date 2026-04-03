@@ -7,8 +7,8 @@
     "email": "",
     "url": ""
   },
-  "homepage": "https://stitch.withgoogle.com/docs/mcp",
-  "repository": "",
+  "homepage": "https://github.com/Robinhood22/stitch-workbench#readme",
+  "repository": "https://github.com/Robinhood22/stitch-workbench",
   "license": "MIT",
   "keywords": [
     "stitch",
@@ -21,9 +21,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Stitch Workbench",
-    "shortDescription": "Design, sync, and ship with Stitch in Codex",
-    "longDescription": "Use Stitch Workbench to make Stitch productive inside Codex: check readiness, resolve projects and screens, sync DESIGN.md and local assets, turn Stitch output into implementation work, and review local UI against Stitch designs.",
+    "displayName": "Stitch Design Director",
+    "shortDescription": "Start with a rough product idea, get serious design directions, pick a winner, and turn Stitch into a stronger design workflow",
+    "longDescription": "Use Stitch Design Director to turn a rough product idea into 2-3 serious design directions, compare them against category benchmarks, choose a winning thesis, lock it into DESIGN.md, generate better Stitch screens, and carry that same direction into implementation or design QA. Start with the repo quickstart in the README if this is your first run.",
     "developerName": "Robinhood22",
     "category": "Coding",
     "capabilities": [
@@ -31,17 +31,20 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://stitch.withgoogle.com/docs/mcp",
+    "websiteURL": "https://github.com/Robinhood22/stitch-workbench#readme",
     "privacyPolicyURL": "https://policies.google.com/privacy",
     "termsOfServiceURL": "https://policies.google.com/terms",
     "defaultPrompt": [
-      "Inspect my Stitch readiness, list my projects, and resolve the right screen for this task.",
-      "Sync a Stitch screen into this repo and turn it into implementation-ready UI work.",
-      "Compare my local page against its Stitch design and tell me the smallest fixes that matter."
+      "Give me 2-3 serious design directions, compare them to the category, and pick the strongest one.",
+      "Define the winning design system in DESIGN.md and generate the first standout Stitch screen.",
+      "Score this Stitch work against a premium rubric and push it past polished-but-generic."
     ],
     "brandColor": "#0B6E4F",
     "composerIcon": "./assets/stitch-workbench-small.svg",
     "logo": "./assets/stitch-workbench.svg",
-    "screenshots": []
+    "screenshots": [
+      "./assets/screenshot-directions.png",
+      "./assets/screenshot-handoff.png"
+    ]
   }
 }

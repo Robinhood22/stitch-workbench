@@ -1,9 +1,9 @@
 interface:
-  display_name: "Stitch Workbench"
-  short_description: "Design, sync, and ship with Stitch in Codex"
+  display_name: "Stitch Design Director"
+  short_description: "Start with a rough product idea, compare real design directions, and turn Stitch into a stronger design workflow"
   icon_small: "./assets/stitch-workbench-small.svg"
   icon_large: "./assets/stitch-workbench.svg"
-  default_prompt: "Use Stitch Workbench to inspect Stitch readiness, sync a design locally, and route it into implementation or review work."
+  default_prompt: "Use Stitch Design Director to clarify the product idea, compare 2-3 serious design directions against the category baseline, choose the strongest one, lock it into DESIGN.md, and carry that winning direction into Stitch generation, review, sync, or implementation. If this is a first run, follow the repo quickstart in README.md."
 
 dependencies:
   tools:

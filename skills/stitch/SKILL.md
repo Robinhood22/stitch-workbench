@@ -7,7 +7,57 @@ description: Coordinate Stitch MCP work for project discovery, readiness checks,
 
 ## Overview
 
-Use this skill as the umbrella entrypoint for Stitch work. Start with a read-only readiness probe, resolve titles to IDs, then route to the narrowest Stitch workflow.
+Use this skill as the umbrella entrypoint for Stitch work. Its job is to take a rough idea, find a strong design direction, test a few serious options, pick a winner, and only then move into generation, sync, review, or code.
+
+If the user wants better design quality and there is no named design thesis yet, do not jump straight to generation. Route to the system and prompt stages first.
+
+This skill should feel like the front door to a premium design workflow, not a menu of Stitch operations.
+
+## Golden Path
+
+Default flow:
+
+1. Run a silent readiness check.
+2. Define the market context, category baseline, and 2-3 materially different concept theses.
+3. Pick the strongest thesis.
+4. Generate anchored variants inside that winning thesis.
+5. Rank the variants with `../stitch-review/SKILL.md`.
+6. Sync the winning direction into `DESIGN.md` with `../stitch-design-system/SKILL.md`.
+7. Validate the winner against `../../references/design-validation-protocol.md`.
+8. Only then generate, edit, sync, review, or hand off to code.
+
+The user should feel like they are being guided by a design director, not handed a bag of tools.
+
+## First-Run Decision Tree
+
+Use this deterministic sequence unless the user gives a more specific request:
+
+1. Run a silent readiness check.
+2. If Stitch auth is not ready, stop and explain how to fix the global MCP configuration.
+3. If the user names an existing project or screen, resolve it by title before asking for anything else.
+4. If the user wants "better," "premium," "award-winning," or "stronger" design and there is no winning thesis yet:
+   - run category scan
+   - refuse screen generation if proof object, dangerous state, or familiarity-versus-differentiation budget are unresolved
+   - define 2-3 materially different concept theses
+   - document what must stay familiar and what one thing may feel new
+   - pick the strongest thesis before generation
+5. If the user already has a winning thesis but no system contract, route to `../stitch-design-system/SKILL.md`.
+6. If the user has a winning screen and wants local implementation, route to `../stitch-sync/SKILL.md` and then `../stitch-to-code/SKILL.md`.
+7. If the user has implementation and wants quality validation, route to `../stitch-review/SKILL.md`.
+
+## User Intents
+
+Natural-language intents to route from:
+
+- "design this product"
+- "give me 3 directions"
+- "pick the strongest one"
+- "define the design system"
+- "generate the first screen"
+- "turn this into code"
+- "review fidelity"
+- "benchmark this design"
+- "validate whether this is actually top-tier"
 
 ## Readiness First
 
@@ -35,15 +85,19 @@ Current expected global shape:
 
 ## Route Quickly
 
+- No auth or readiness:
+  stop, explain the global MCP fix, and do not continue
+- Rough idea, beauty request, no winning thesis:
+  `../stitch-prompt/SKILL.md` then `../stitch-design-system/SKILL.md`
 - `DESIGN.md`, brand system, theme tokens, or global visual direction:
   `../stitch-design-system/SKILL.md`
-- Weak, vague, or under-specified generation/edit prompts:
+- Weak, vague, or under-specified generation or edit asks:
   `../stitch-prompt/SKILL.md`
-- Local syncing of HTML, screenshots, or metadata:
+- Existing project or screen that needs local references:
   `../stitch-sync/SKILL.md`
-- Turning synced Stitch output into repo code:
+- Synced Stitch output that needs repo code:
   `../stitch-to-code/SKILL.md`
-- Comparing local UI against Stitch output:
+- Local UI that needs scoring or fidelity review:
   `../stitch-review/SKILL.md`
 
 ## Model and Device Defaults
@@ -51,6 +105,20 @@ Current expected global shape:
 - Default `modelId` to `GEMINI_3_1_PRO` when design quality matters.
 - Use `GEMINI_3_FLASH` for fast exploratory loops.
 - Default `deviceType` to the target product surface or the existing Stitch screen. If unclear, use `AGNOSTIC`.
+
+When the request is "make it look great" or "make it award-winning":
+
+- run a silent readiness check
+- define the category baseline, risk profile, and proof expectations
+- choose benchmark references by role: incumbent, outlier, trust leader
+- refuse generation until proof object, dangerous state, and familiarity budget are explicit
+- create 2-3 materially different concept theses before any screen generation
+- write what must stay familiar and what one thing may feel new
+- pick the strongest thesis second
+- generate 3 anchored variants inside that thesis third
+- rank the variants with `../stitch-review/SKILL.md`
+- validate the winner against `../../references/design-validation-protocol.md`
+- sync the winning direction into `DESIGN.md` before implementation
 
 ## Mutation Guardrails
 
@@ -72,3 +140,8 @@ Those calls are not safely idempotent. If the response is ambiguous, inspect Sti
 - Do not silently create duplicate projects or screens.
 - Do not treat raw Stitch HTML as final production code.
 - Do not store secrets, tokens, or auth headers in repo files or `.stitch/`.
+- Do not call Stitch with a vague beauty request when the real problem is missing direction.
+- Do not skip direction selection when the user asks for premium quality but the current system is still generic.
+- Do not turn a first-run experience into a scavenger hunt across skill files.
+- Do not call a direction top-tier until it clears the external validation protocol.
+- Do not proceed to generation while proof object, dangerous state, or familiarity budget remain unresolved.

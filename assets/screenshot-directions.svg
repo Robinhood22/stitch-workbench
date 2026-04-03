@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1180" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FFF8"/>
+      <stop offset="1" stop-color="#E3F4EC"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="120" y1="120" x2="940" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6E4F"/>
+      <stop offset="1" stop-color="#154C79"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="36" fill="url(#bg)"/>
+  <rect x="52" y="52" width="1176" height="616" rx="28" fill="#FFFFFF"/>
+  <rect x="92" y="92" width="532" height="536" rx="28" fill="url(#hero)"/>
+  <text x="132" y="162" fill="#DFF7EC" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">STITCH DESIGN DIRECTOR</text>
+  <text x="132" y="228" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Start with direction,</text>
+  <text x="132" y="280" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="46" font-weight="700">not random polish.</text>
+  <text x="132" y="338" fill="#D9F2E8" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="24">Compare serious concepts, choose a defensible thesis,</text>
+  <text x="132" y="372" fill="#D9F2E8" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="24">then lock it into the system before screen generation.</text>
+
+  <rect x="132" y="432" width="184" height="74" rx="20" fill="#F6FFF8"/>
+  <text x="158" y="466" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">1. Direction</text>
+  <text x="158" y="495" fill="#225A4A" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="16">2-3 real theses</text>
+
+  <rect x="334" y="432" width="184" height="74" rx="20" fill="#F6FFF8" fill-opacity="0.92"/>
+  <text x="360" y="466" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">2. Rubric</text>
+  <text x="360" y="495" fill="#225A4A" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="16">benchmarks + trust</text>
+
+  <rect x="132" y="524" width="386" height="74" rx="20" fill="#F6FFF8" fill-opacity="0.88"/>
+  <text x="158" y="558" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">3. Winning thesis into DESIGN.md</text>
+  <text x="158" y="587" fill="#225A4A" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="16">familiarity budget, proof model, surface rules</text>
+
+  <text x="684" y="146" fill="#0F172A" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Golden first run</text>
+  <text x="684" y="184" fill="#355062" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="18">A premium workflow for product teams that want standout UI without losing trust.</text>
+
+  <rect x="684" y="228" width="468" height="92" rx="22" fill="#F7FBF8" stroke="#D2E7DC"/>
+  <text x="716" y="266" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Silent readiness check</text>
+  <text x="716" y="295" fill="#3A5567" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Auth first. No fake progress if Stitch is not ready.</text>
+
+  <rect x="684" y="338" width="468" height="92" rx="22" fill="#F7FBF8" stroke="#D2E7DC"/>
+  <text x="716" y="376" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Category scan + concept divergence</text>
+  <text x="716" y="405" fill="#3A5567" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Pick a thesis only after comparing what stays familiar and what gets bold.</text>
+
+  <rect x="684" y="448" width="468" height="92" rx="22" fill="#F7FBF8" stroke="#D2E7DC"/>
+  <text x="716" y="486" fill="#0B6E4F" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Anchored variants + scorecard</text>
+  <text x="716" y="515" fill="#3A5567" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="17">Three variants, one winning axis, no generic committee blends.</text>
+
+  <rect x="684" y="558" width="468" height="70" rx="22" fill="#0B6E4F"/>
+  <text x="716" y="599" fill="#FFFFFF" font-family="Avenir Next, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">From rough idea to design system with teeth</text>
+</svg>

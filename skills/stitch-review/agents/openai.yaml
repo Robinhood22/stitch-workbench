@@ -1,4 +1,4 @@
 interface:
-  display_name: "Stitch Review"
-  short_description: "Review code against Stitch"
-  default_prompt: "Use $stitch-review to compare local UI against Stitch designs and propose the smallest high-value fixes."
+  display_name: "Design QA"
+  short_description: "Score design quality, system fidelity, and category leadership"
+  default_prompt: "Use $stitch-review to classify the screen type, check DESIGN.md non-negotiables, score the UI against the weighted rubric, and propose the smallest fixes that materially raise the score without losing the winning direction."

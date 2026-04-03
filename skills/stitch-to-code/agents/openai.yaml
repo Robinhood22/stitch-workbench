@@ -1,4 +1,4 @@
 interface:
-  display_name: "Stitch To Code"
-  short_description: "Translate Stitch output into code"
-  default_prompt: "Use $stitch-to-code to turn synced Stitch output into local UI work and route to the best implementation skill."
+  display_name: "Implementation Handoff"
+  short_description: "Carry the winning design direction into production UI without losing its system logic"
+  default_prompt: "Use $stitch-to-code to turn synced Stitch output into local UI work while preserving the winning direction, proof model, hierarchy, state behavior, and non-negotiables that make the design distinctive."
