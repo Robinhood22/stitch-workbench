@@ -1,0 +1,17 @@
+interface:
+  display_name: "Stitch Workbench"
+  short_description: "Design, sync, and ship with Stitch in Codex"
+  icon_small: "./assets/stitch-workbench-small.svg"
+  icon_large: "./assets/stitch-workbench.svg"
+  default_prompt: "Use Stitch Workbench to inspect Stitch readiness, sync a design locally, and route it into implementation or review work."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "stitch"
+      description: "Global Stitch MCP server"
+      transport: "streamable_http"
+      url: "https://stitch.googleapis.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

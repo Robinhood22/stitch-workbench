@@ -1,0 +1,47 @@
+{
+  "name": "stitch-workbench",
+  "version": "0.1.0",
+  "description": "Make Stitch productive inside Codex with readiness checks, design-system sync, prompt compilation, asset syncing, code handoff, and review workflows.",
+  "author": {
+    "name": "Robinhood22",
+    "email": "",
+    "url": ""
+  },
+  "homepage": "https://stitch.withgoogle.com/docs/mcp",
+  "repository": "",
+  "license": "MIT",
+  "keywords": [
+    "stitch",
+    "design",
+    "ui",
+    "mcp",
+    "design-system",
+    "react",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Stitch Workbench",
+    "shortDescription": "Design, sync, and ship with Stitch in Codex",
+    "longDescription": "Use Stitch Workbench to make Stitch productive inside Codex: check readiness, resolve projects and screens, sync DESIGN.md and local assets, turn Stitch output into implementation work, and review local UI against Stitch designs.",
+    "developerName": "Robinhood22",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://stitch.withgoogle.com/docs/mcp",
+    "privacyPolicyURL": "https://policies.google.com/privacy",
+    "termsOfServiceURL": "https://policies.google.com/terms",
+    "defaultPrompt": [
+      "Inspect my Stitch readiness, list my projects, and resolve the right screen for this task.",
+      "Sync a Stitch screen into this repo and turn it into implementation-ready UI work.",
+      "Compare my local page against its Stitch design and tell me the smallest fixes that matter."
+    ],
+    "brandColor": "#0B6E4F",
+    "composerIcon": "./assets/stitch-workbench-small.svg",
+    "logo": "./assets/stitch-workbench.svg",
+    "screenshots": []
+  }
+}

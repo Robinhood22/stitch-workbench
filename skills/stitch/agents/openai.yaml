@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch Router"
+  short_description: "Route Stitch work cleanly"
+  default_prompt: "Use $stitch to inspect readiness, resolve Stitch projects/screens, and route to the right Stitch workflow."

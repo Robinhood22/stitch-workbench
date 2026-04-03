@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch Prompting"
+  short_description: "Compile strong Stitch prompts"
+  default_prompt: "Use $stitch-prompt to compile a high-signal Stitch generation or edit prompt from product and design context."

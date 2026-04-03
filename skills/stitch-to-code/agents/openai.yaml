@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch To Code"
+  short_description: "Translate Stitch output into code"
+  default_prompt: "Use $stitch-to-code to turn synced Stitch output into local UI work and route to the best implementation skill."

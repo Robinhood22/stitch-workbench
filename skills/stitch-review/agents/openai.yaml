@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch Review"
+  short_description: "Review code against Stitch"
+  default_prompt: "Use $stitch-review to compare local UI against Stitch designs and propose the smallest high-value fixes."

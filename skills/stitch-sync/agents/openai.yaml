@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stitch Sync"
+  short_description: "Sync Stitch assets locally"
+  default_prompt: "Use $stitch-sync to resolve Stitch screen metadata and sync HTML or screenshots into the local repo."
